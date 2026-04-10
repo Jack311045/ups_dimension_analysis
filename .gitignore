@@ -1,0 +1,25 @@
+# data files (proprietary)
+data/*.xlsx
+data/*.xls
+data/ups_zones/
+data/ups_zones_copy/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
